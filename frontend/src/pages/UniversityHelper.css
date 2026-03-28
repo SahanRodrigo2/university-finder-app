@@ -1,0 +1,725 @@
+/* =============================================
+   University Application Helper — Styles
+   ============================================= */
+
+.uh-page {
+  min-height: 100vh;
+  background: #1f2937;
+  padding: 30px 20px;
+  box-sizing: border-box;
+}
+
+/* ---- Top hero ---- */
+.uh-hero {
+  text-align: center;
+  color: white;
+  margin-bottom: 30px;
+}
+
+.uh-hero h1 {
+  font-size: 32px;
+  margin: 0 0 8px 0;
+}
+
+.uh-hero p {
+  font-size: 15px;
+  opacity: 0.85;
+  margin: 0;
+}
+
+/* ---- Setup card (university + program selection) ---- */
+.uh-setup-card {
+  max-width: 640px;
+  margin: 0 auto 30px;
+  background: white;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+}
+
+.uh-setup-card h2 {
+  margin: 0 0 20px 0;
+  font-size: 20px;
+  color: #333;
+  text-align: center;
+}
+
+.uh-setup-row {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.uh-setup-row .uh-field {
+  flex: 1;
+  min-width: 200px;
+}
+
+.uh-field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.uh-field input,
+.uh-field select {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #333;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+.uh-field input:focus,
+.uh-field select:focus {
+  border-color: #f5a623;
+}
+
+.uh-start-btn {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #f5a623, #d4891a);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.uh-start-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(245, 166, 35, 0.4);
+}
+
+.uh-start-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ---- Main layout after setup ---- */
+.uh-main {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+/* ---- Sidebar / Step navigation ---- */
+.uh-sidebar {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+  position: sticky;
+  top: 20px;
+}
+
+.uh-sidebar-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #f5a623;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin: 0 0 16px 0;
+}
+
+.uh-uni-info {
+  background: #fff9ee;
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 20px;
+  font-size: 13px;
+  color: #444;
+}
+
+.uh-uni-info strong {
+  display: block;
+  color: #f5a623;
+  font-size: 15px;
+  margin-bottom: 2px;
+}
+
+.uh-change-btn {
+  margin-top: 10px;
+  width: 100%;
+  padding: 8px;
+  background: #eee;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+  color: #555;
+  transition: background 0.2s;
+}
+
+.uh-change-btn:hover {
+  background: #ddd;
+}
+
+.uh-steps-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.uh-step-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border: none;
+  border-radius: 10px;
+  background: #f8f9fa;
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+  transition: all 0.2s;
+  position: relative;
+}
+
+.uh-step-btn:hover {
+  background: #fff3d6;
+}
+
+.uh-step-btn.active {
+  background: linear-gradient(135deg, #f5a623, #d4891a);
+  color: white;
+  box-shadow: 0 3px 12px rgba(102, 126, 234, 0.35);
+}
+
+.uh-step-btn.completed {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.uh-step-icon {
+  font-size: 20px;
+  min-width: 28px;
+  text-align: center;
+}
+
+.uh-step-label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.uh-step-sub {
+  font-size: 11px;
+  opacity: 0.7;
+}
+
+.uh-step-check {
+  margin-left: auto;
+  font-size: 16px;
+  color: #4caf50;
+}
+
+.uh-step-btn.active .uh-step-check {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Overall progress */
+.uh-overall-progress {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #eee;
+}
+
+.uh-progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 6px;
+}
+
+.uh-progress-track {
+  height: 6px;
+  background: #eee;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.uh-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #f5a623, #d4891a);
+  border-radius: 4px;
+  transition: width 0.4s ease;
+}
+
+/* ---- Content panel ---- */
+.uh-content {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+}
+
+.uh-content-header {
+  background: linear-gradient(135deg, #f5a623, #d4891a);
+  color: white;
+  padding: 24px 28px;
+}
+
+.uh-content-header h2 {
+  margin: 0 0 6px 0;
+  font-size: 22px;
+}
+
+.uh-content-header p {
+  margin: 0;
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+.uh-content-body {
+  padding: 28px;
+}
+
+/* ---- Step: Application Overview ---- */
+.uh-overview-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.uh-overview-card {
+  background: #f8f9ff;
+  border: 2px solid #fff3d6;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.uh-overview-card:hover {
+  border-color: #f5a623;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(102, 126, 234, 0.15);
+}
+
+.uh-overview-card .oc-icon {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.uh-overview-card h3 {
+  margin: 0 0 6px 0;
+  font-size: 15px;
+  color: #333;
+}
+
+.uh-overview-card p {
+  margin: 0;
+  font-size: 12px;
+  color: #888;
+}
+
+.uh-timeline {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.uh-timeline h3 {
+  margin: 0 0 16px 0;
+  font-size: 15px;
+  color: #333;
+}
+
+.uh-timeline-item {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 16px;
+  align-items: flex-start;
+}
+
+.uh-tl-dot {
+  width: 30px;
+  height: 30px;
+  min-width: 30px;
+  background: linear-gradient(135deg, #f5a623, #d4891a);
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.uh-tl-content h4 {
+  margin: 0 0 3px 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.uh-tl-content p {
+  margin: 0;
+  font-size: 12px;
+  color: #888;
+}
+
+/* ---- Step: Documents Checklist ---- */
+.uh-checklist-group {
+  margin-bottom: 28px;
+}
+
+.uh-checklist-group h3 {
+  font-size: 15px;
+  color: #444;
+  margin: 0 0 12px 0;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.uh-checklist-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 14px;
+  margin-bottom: 8px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.uh-checklist-item:hover {
+  background: #fff9ee;
+  border-color: #c7ceff;
+}
+
+.uh-checklist-item.checked {
+  background: #e8f5e9;
+  border-color: #a5d6a7;
+}
+
+.uh-checklist-item input[type='checkbox'] {
+  width: 18px;
+  height: 18px;
+  min-width: 18px;
+  cursor: pointer;
+  accent-color: #4caf50;
+  margin-top: 2px;
+}
+
+.uh-item-info h4 {
+  margin: 0 0 3px 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.uh-item-info p {
+  margin: 0;
+  font-size: 12px;
+  color: #888;
+}
+
+.uh-checklist-item.checked .uh-item-info h4 {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.uh-checklist-progress {
+  background: #fff9ee;
+  border-radius: 10px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.uh-cp-text {
+  font-size: 14px;
+  color: #f5a623;
+  font-weight: 600;
+}
+
+.uh-cp-bar {
+  width: 160px;
+  height: 6px;
+  background: #c7ceff;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.uh-cp-fill {
+  height: 100%;
+  background: #f5a623;
+  border-radius: 4px;
+  transition: width 0.3s;
+}
+
+/* ---- Step: Fill the Form ---- */
+.uh-instructions-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 28px 0;
+}
+
+.uh-instruction-item {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+  margin-bottom: 12px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  border-left: 4px solid #f5a623;
+  align-items: flex-start;
+}
+
+.uh-instruction-num {
+  width: 28px;
+  height: 28px;
+  min-width: 28px;
+  background: #f5a623;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.uh-instruction-text h4 {
+  margin: 0 0 4px 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.uh-instruction-text p {
+  margin: 0;
+  font-size: 13px;
+  color: #666;
+  line-height: 1.5;
+}
+
+.uh-tips-box {
+  background: #fff8e1;
+  border: 1px solid #ffe082;
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-bottom: 20px;
+}
+
+.uh-tips-box h4 {
+  margin: 0 0 10px 0;
+  font-size: 14px;
+  color: #f57c00;
+}
+
+.uh-tips-box ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.uh-tips-box li {
+  font-size: 13px;
+  color: #5d4037;
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+/* ---- Step: Submit Application ---- */
+.uh-submit-checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px 0;
+}
+
+.uh-submit-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  margin-bottom: 10px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.uh-submit-item:hover {
+  background: #fff9ee;
+}
+
+.uh-submit-item.done {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.uh-submit-item input[type='checkbox'] {
+  width: 18px;
+  height: 18px;
+  accent-color: #4caf50;
+  cursor: pointer;
+}
+
+.uh-submit-confirm {
+  background: linear-gradient(135deg, #f5a623, #d4891a);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 16px 28px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  transition: transform 0.2s, box-shadow 0.2s;
+  margin-top: 8px;
+}
+
+.uh-submit-confirm:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(245, 166, 35, 0.4);
+}
+
+.uh-submit-confirm:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.uh-submitted-banner {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.uh-submitted-banner .sb-icon {
+  font-size: 56px;
+  margin-bottom: 16px;
+}
+
+.uh-submitted-banner h3 {
+  font-size: 22px;
+  color: #2e7d32;
+  margin: 0 0 10px 0;
+}
+
+.uh-submitted-banner p {
+  font-size: 14px;
+  color: #666;
+  max-width: 380px;
+  margin: 0 auto 20px;
+  line-height: 1.6;
+}
+
+.uh-restart-btn {
+  padding: 12px 28px;
+  background: #fff9ee;
+  color: #f5a623;
+  border: 2px solid #f5a623;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.uh-restart-btn:hover {
+  background: #f5a623;
+  color: white;
+}
+
+/* ---- Step nav footer buttons ---- */
+.uh-nav-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 28px;
+  border-top: 1px solid #f0f0f0;
+  gap: 12px;
+}
+
+.uh-nav-btn {
+  padding: 11px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+}
+
+.uh-nav-btn.prev {
+  background: #f0f0f0;
+  color: #555;
+}
+
+.uh-nav-btn.prev:hover {
+  background: #ddd;
+}
+
+.uh-nav-btn.next {
+  background: linear-gradient(135deg, #f5a623, #d4891a);
+  color: white;
+  margin-left: auto;
+}
+
+.uh-nav-btn.next:hover {
+  box-shadow: 0 4px 12px rgba(245, 166, 35, 0.4);
+  transform: translateY(-1px);
+}
+
+.uh-nav-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* ---- Info alert ---- */
+.uh-alert {
+  display: flex;
+  gap: 10px;
+  background: #e3f2fd;
+  border: 1px solid #90caf9;
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 13px;
+  color: #1565c0;
+  margin-bottom: 20px;
+  align-items: flex-start;
+  line-height: 1.5;
+}
+
+.uh-alert-icon {
+  font-size: 18px;
+  min-width: 22px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .uh-main {
+    grid-template-columns: 1fr;
+  }
+
+  .uh-sidebar {
+    position: static;
+  }
+
+  .uh-steps-nav {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
