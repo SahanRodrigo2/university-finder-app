@@ -10,13 +10,13 @@ A comprehensive AI-powered platform for Sri Lankan A/L students to discover univ
 
 This is a **full-stack MERN application** with integrated ML capabilities for:
 
-✅ **University Recommendations** - AI-powered matching based on A/L results
-✅ **Career Path Prediction** - ML models predict suitable careers
-✅ **Skill Gap Analysis** - Suggests certifications to bridge gaps
-✅ **Mentorship Booking** - Connect with professionals
-✅ **CV Generation** - Auto-generate professional CVs
-✅ **Chatbot Support** - Rule-based + ML-powered assistance
-✅ **Admin Dashboard** - Manage system data
+**University Recommendations** - AI-powered matching based on A/L results
+**Career Path Prediction** - ML models predict suitable careers
+**Skill Gap Analysis** - Suggests certifications to bridge gaps
+**Mentorship Booking** - Connect with professionals
+**CV Generation** - Auto-generate professional CVs
+**Chatbot Support** - Rule-based + ML-powered assistance
+**Admin Dashboard** - Manage system data
 
 ---
 
